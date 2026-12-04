@@ -1,0 +1,41 @@
+{
+  "name": "tidy-touch",
+  "version": "1.0.0",
+  "description": "TidyTouch house cleaning, laundry and ironing website",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build && tsx scripts/prerender.tsx",
+    "test": "tsx --test tests/*.test.ts",
+    "preview": "tsx scripts/preview.ts",
+    "deploy": "npm run build && wrangler deploy",
+    "preview:cloudflare": "wrangler dev",
+    "format": "prettier --write src server scripts tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrewmadume/tidy-touch.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/andrewmadume/tidy-touch/issues"
+  },
+  "homepage": "https://github.com/andrewmadume/tidy-touch#readme",
+  "dependencies": {
+    "lucide-react": "^1.87.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "wrangler": "^4.171.0"
+  },
+  "private": true
+}

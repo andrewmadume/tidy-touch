@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local Wrangler preview; never commit actual credentials.
+PUBLIC_ORIGIN=http://localhost:8787
+RESEND_API_KEY=
+ENQUIRY_FROM=
+ENQUIRY_TO=
+TURNSTILE_SECRET_KEY=
+TURNSTILE_SITE_KEY=

@@ -1,0 +1,62 @@
+// Add verified business details here. Empty values render honest placeholders.
+export const business = {
+  name: "TidyTouch",
+  slogan: "Your Home. Our Touch of Clean.",
+  telephone: "",
+  whatsapp: "",
+  email: "",
+  address: "",
+  serviceAreas: [] as string[],
+  operatingHours: "",
+  socials: {} as Record<string, string>,
+  mapsEmbedUrl: "",
+};
+export const routes = [
+  "/",
+  "/about",
+  "/services",
+  "/packages",
+  "/booking",
+  "/gallery",
+  "/faqs",
+  "/contact",
+  "/privacy",
+];
+export const metadata: Record<string, [string, string]> = {
+  "/": [
+    "A little care. A lighter everyday.",
+    "House cleaning, laundry and professional ironing with a thoughtful touch. Request your personalised quotation from TidyTouch.",
+  ],
+  "/about": [
+    "Thoughtful care, from the start",
+    "Meet TidyTouch: our mission, values and approach to dependable home cleaning, laundry and ironing.",
+  ],
+  "/services": [
+    "Freshness, in every detail",
+    "Explore general and deep house cleaning, washing, drying, folding and professional ironing services.",
+  ],
+  "/packages": [
+    "Your home. Your kind of care.",
+    "Explore flexible TidyTouch cleaning, laundry and ironing packages. Request a personalised quote without fixed price assumptions.",
+  ],
+  "/booking": [
+    "Make room for a fresher day",
+    "Request a TidyTouch cleaning, laundry or ironing appointment. Availability and service details are confirmed personally.",
+  ],
+  "/gallery": [
+    "A little inspiration for home",
+    "Explore representative home cleaning, fresh laundry and ironing imagery. Stock photographs are inspiration, not completed TidyTouch projects.",
+  ],
+  "/faqs": [
+    "A few things you might be wondering",
+    "Find answers about cleaning, laundry, ironing, quotations, service arrangements and booking enquiries.",
+  ],
+  "/contact": [
+    "Let’s talk about your home",
+    "Send TidyTouch an enquiry about home cleaning, laundry and ironing, or request a tailored quotation.",
+  ],
+  "/privacy": [
+    "Your privacy matters",
+    "Read how TidyTouch enquiry forms are designed to handle your contact and booking information.",
+  ],
+};
