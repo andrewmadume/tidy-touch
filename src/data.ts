@@ -207,19 +207,19 @@ export const faqs = [
   ],
   [
     "How do I request a quotation?",
-    "Complete the booking enquiry with your service choices, property details and requirements. Pricing is tailored to the agreed work.",
+    "Online House Cleaning, Laundry and Ironing appointments are US$20 for one hour. For a larger job, deep clean or combined package, contact the team to agree the scope and quotation.",
   ],
   [
     "Can I book multiple services together?",
-    "Yes. Select more than one service in the booking form or explore the Complete TidyTouch package.",
+    "Choose one service per online appointment in Mfaro Booking. For several services, book separate time slots or contact TidyTouch about a combined household package.",
   ],
   [
     "How do I reschedule an appointment?",
-    "Contact the team using your original confirmation details. Any change depends on availability and the terms agreed for your appointment.",
+    "Use the private management link provided by Mfaro Booking, or contact the team. Changes depend on availability and the booking policy shown when you reserve.",
   ],
   [
     "Which areas do you service?",
-    "Service areas are awaiting confirmation. Include your location in your enquiry so the team can check coverage.",
+    "TidyTouch is based in Harare. Contact the team to confirm that your particular address is covered before your appointment.",
   ],
   [
     "Do you provide cleaning products and equipment?",
@@ -227,7 +227,7 @@ export const faqs = [
   ],
   [
     "How do I make a booking?",
-    "Send a booking enquiry with a preferred date and time. An enquiry is not a confirmed appointment; the team will contact you to confirm availability.",
+    "Open Book Now, choose House Cleaning, Laundry or Ironing in Mfaro Booking, select an available time and enter your details. Appointments are one hour at US$20, with booking hours from 08:00 to 18:00 daily in Harare time. Follow Mfaro Booking’s submission and confirmation steps.",
   ],
 ];
 export const photos = [

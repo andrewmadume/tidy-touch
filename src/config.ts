@@ -2,14 +2,17 @@
 export const business = {
   name: "TidyTouch",
   slogan: "Your Home. Our Touch of Clean.",
-  telephone: "",
+  telephone: "+263772412794",
   whatsapp: "",
-  email: "",
-  address: "",
-  serviceAreas: [] as string[],
-  operatingHours: "",
+  email: "atm.madume@yahoo.com",
+  address: "Harare",
+  serviceAreas: ["Harare"] as string[],
+  operatingHours: "Daily, 08:00–18:00 (Harare time)",
   socials: {} as Record<string, string>,
   mapsEmbedUrl: "",
+  // Customer-facing Mfaro Booking page for this business.
+  bookingUrl:
+    "https://mfarobooking.vercel.app/?book=aab06072-7187-4d07-a761-e9b211c3ffca",
 };
 export const routes = [
   "/",
@@ -41,7 +44,7 @@ export const metadata: Record<string, [string, string]> = {
   ],
   "/booking": [
     "Make room for a fresher day",
-    "Request a TidyTouch cleaning, laundry or ironing appointment. Availability and service details are confirmed personally.",
+    "Book a one-hour TidyTouch house cleaning, laundry or ironing appointment for US$20 through Mfaro Booking. Daily availability in Harare, 08:00–18:00.",
   ],
   "/gallery": [
     "A little inspiration for home",

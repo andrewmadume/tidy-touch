@@ -2,6 +2,16 @@
 
 ## Vercel hosting
 
+## TidyTouch bookings through Mfaro Booking
+
+TidyTouch’s booking page is `https://mfarobooking.vercel.app/?book=aab06072-7187-4d07-a761-e9b211c3ffca`. The website’s `/booking` page embeds this customer page and provides a direct-link fallback. All existing Book Now and service/package booking links lead to `/booking`. Bookings are stored in Mfaro Booking rather than sent through the legacy enquiry email endpoint.
+
+Configured business: TidyTouch, Harare, Zimbabwe; USD; Africa/Harare; daily booking hours 08:00–18:00. House Cleaning, Laundry Services and Ironing Services each use a one-hour slot at US$20. Mfaro holds one appointment at a time against the TidyTouch Team and TidyTouch Service Appointment resource. No online deposit is requested. The Mfaro default 60-minute notice, 365-day advance window and 24-hour cancellation window remain editable in Settings.
+
+The central website configuration contains the approved contact email and phone. `bookingUrl` can be changed there if the business booking link changes. Keep `mfarobooking.vercel.app` in the `frame-src` directive in `vercel.json` and `public/_headers`. Contact email enquiries remain separately configurable; they are not required for Mfaro bookings.
+
+### Deployment settings
+
 The repository also supports Git-connected Vercel deployment using `vercel.json` and Node.js functions under `api/`. These reuse the exact enquiry handler from the Cloudflare implementation. Set `SITE_URL` to the production HTTPS origin for the build. Configure the same six enquiry variables described below in Vercel’s production environment to enable forms. Until email and Turnstile are configured, the public website can be browsed while forms clearly show that enquiries are unavailable. Pushes to `main` deploy automatically once the Git integration is linked.
 
 A responsive React + TypeScript business website for house cleaning, laundry and ironing. Built with Vite, Lucide icons and modern CSS. Cloudflare Workers serves prerendered HTML and a protected enquiry API.

@@ -1857,3 +1857,34 @@ button:disabled {
     animation: none !important;
   }
 }
+.mfaro-booking-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+  margin-bottom: 24px;
+  background: #f0f5eb;
+  border-radius: 10px;
+}
+.mfaro-booking-bar p {
+  margin: 8px 0 0;
+  font-size: 0.875rem;
+}
+.mfaro-booking-frame {
+  width: 100%;
+  min-height: 1280px;
+  border: 1px solid #dfe7d9;
+  border-radius: 12px;
+  background: white;
+}
+@media (max-width: 640px) {
+  .mfaro-booking-bar {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 20px;
+  }
+  .mfaro-booking-frame {
+    min-height: 1460px;
+  }
+}

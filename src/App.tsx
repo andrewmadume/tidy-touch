@@ -278,13 +278,13 @@ function Home() {
               House,
             ],
             [
-              "Request a booking",
-              "Tell us what you need and when suits you.",
+              "Pick your time",
+              "Choose an available one-hour appointment.",
               Menu,
             ],
             [
-              "We confirm the details",
-              "We’ll agree availability, scope and your quotation.",
+              "Book with Mfaro",
+              "Enter your details and review your booking.",
               MessageCircle,
             ],
             [
@@ -957,7 +957,56 @@ function EnquiryForm({ contact = false }: { contact?: boolean }) {
     </form>
   );
 }
+function MfaroBooking() {
+  const embedUrl = new URL(business.bookingUrl);
+  embedUrl.searchParams.set("embed", "1");
+  return (
+    <section className="wrap section">
+      <Intro
+        eyebrow="BOOK WITH MFARO BOOKING"
+        title="A little less admin. A fresher home."
+      >
+        Choose your TidyTouch service and send your booking through Mfaro
+        Booking. Review the service details and booking terms before submitting.
+      </Intro>
+      <div className="mfaro-booking-bar">
+        <div>
+          <strong>TidyTouch online booking</strong>
+          <p>One-hour appointments · US$20 · Harare</p>
+          <p>
+            Daily, 08:00–18:00 (Harare time). Choose House Cleaning, Laundry or
+            Ironing below.
+          </p>
+        </div>
+        <a
+          className="button outline"
+          href={business.bookingUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open booking in a new tab
+        </a>
+      </div>
+      <p className="notice">
+        For a service at your home, choose “Client site” in the booking form and
+        add your address and requirements in the booking notes. Payment is
+        arranged directly with TidyTouch.
+      </p>
+      <iframe
+        className="mfaro-booking-frame"
+        src={embedUrl.toString()}
+        title="Book a TidyTouch service with Mfaro Booking"
+        referrerPolicy="strict-origin-when-cross-origin"
+      />
+      <p className="notice">
+        If the booking form does not load, use “Open booking in a new tab”
+        above.
+      </p>
+    </section>
+  );
+}
 function Booking() {
+  if (business.bookingUrl) return <MfaroBooking />;
   return (
     <section className="wrap section">
       <Intro
@@ -1106,11 +1155,11 @@ function Privacy() {
         ],
         [
           "Storage and protection",
-          "When configured, enquiries are transmitted over HTTPS through a Cloudflare Worker and forwarded to the business mailbox using Resend. No enquiry database is included in this website. Mailbox access, retention and deletion must be managed by the business; the retention schedule is awaiting confirmation. The site does not log enquiry contents in application code.",
+          "Online bookings are submitted directly to Mfaro Booking, which stores the appointment and customer details for TidyTouch to manage. This website does not copy the information entered inside the Mfaro booking form. When separately configured, contact enquiries are forwarded to the business mailbox using Resend. Access, retention and deletion must be managed by the business; the retention schedule is awaiting confirmation.",
         ],
         [
           "Third-party services",
-          "Cloudflare hosts the site and provides Turnstile spam protection. Resend processes email delivery and the business email provider holds received enquiries. These providers may process information outside your country; their terms and safeguards should be assessed before launch. WhatsApp, maps and social links are optional and only enabled when configured. Following them is subject to those providers’ privacy practices.",
+          "Vercel hosts the TidyTouch website. The booking page embeds Mfaro Booking at mfarobooking.vercel.app; information entered there is processed by Mfaro Booking for appointment management. Turnstile and Resend are used only when the separate contact enquiry service is configured. These providers may process information outside your country. Optional WhatsApp, maps and social links are subject to those providers’ privacy practices.",
         ],
         [
           "Cookies and analytics",
@@ -1118,7 +1167,7 @@ function Privacy() {
         ],
         [
           "Your privacy rights",
-          "Depending on applicable law, you may request access, correction, deletion, restriction or withdrawal of consent, subject to lawful retention obligations. Business privacy contact details are awaiting confirmation. Once available, contact the responsible party using the published contact page.",
+          `Depending on applicable law, you may request access, correction, deletion, restriction or withdrawal of consent, subject to lawful retention obligations. Contact TidyTouch at ${business.email || "the email published on the contact page"} about your information, including information held in Mfaro Booking.`,
         ],
         [
           "POPIA and other applicable laws",
