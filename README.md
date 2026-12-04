@@ -1,5 +1,9 @@
 # TidyTouch
 
+## Vercel hosting
+
+The repository also supports Git-connected Vercel deployment using `vercel.json` and Node.js functions under `api/`. These reuse the exact enquiry handler from the Cloudflare implementation. Set `SITE_URL` to the production HTTPS origin for the build. Configure the same six enquiry variables described below in Vercel’s production environment to enable forms. Until email and Turnstile are configured, the public website can be browsed while forms clearly show that enquiries are unavailable. Pushes to `main` deploy automatically once the Git integration is linked.
+
 A responsive React + TypeScript business website for house cleaning, laundry and ironing. Built with Vite, Lucide icons and modern CSS. Cloudflare Workers serves prerendered HTML and a protected enquiry API.
 
 ## Status
